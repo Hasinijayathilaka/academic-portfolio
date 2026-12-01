@@ -202,6 +202,14 @@ a{
   box-shadow:0 10px 22px rgba(69,42,58,.12);
 }
 
+.supervisor {
+  font-size: 0.85rem;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-top: -4px;
+  margin-bottom: 12px;
+}
+
 .primary{
   background:var(--accent2);
   color:#fff;
